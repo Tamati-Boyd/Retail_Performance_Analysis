@@ -85,10 +85,10 @@ The all-years Net Profit ($67.9M) equals the sum of the four individual years.
 
 ```
 ├── README.md
-├── Retail_Performance_Analysis.xlsx     # workbook with data model, measures, dashboard
-├── RETAIL_PERFORMANCE_ANALYSIS_CASE_STUDY.docx   # full write-up
-├── data/                                # sales.csv, stores.csv, products.csv, date.csv
-└── images/dashboard.png
+├── docs/Retail_Performance_Analysis.xlsx              # workbook with data model, measures, dashboard
+├── docs/RETAIL_PERFORMANCE_ANALYSIS_CASE_STUDY.docx   # full write-up
+├── docs/data/                                         # sales.csv, stores.csv, products.csv, date.csv
+└── docs/images/dashboard.png
 ```
 
 ## Using the workbook
