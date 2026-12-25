@@ -90,6 +90,7 @@ The all-years Net Profit ($67.9M) equals the sum of the four individual years.
 ├── docs/data/                                         # sales.csv, stores.csv, products.csv, date.csv
 └── docs/images/                                       # dashboard and data model images
 ```
+** Due to size, sales.csv is compressed (sales.zip)
 
 ## Using the workbook
 
