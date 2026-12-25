@@ -89,8 +89,9 @@ The all-years Net Profit ($67.9M) equals the sum of the four individual years.
 ├── docs/RETAIL_PERFORMANCE_ANALYSIS_CASE_STUDY.docx   # full write-up
 ├── docs/data/                                         # sales.csv, stores.csv, products.csv, date.csv
 └── docs/images/                                       # dashboard and data model images
+** Due to size, sales.csv is compressed (sales.zip) **
 ```
-** Due to size, sales.csv is compressed (sales.zip)
+
 
 ## Using the workbook
 
