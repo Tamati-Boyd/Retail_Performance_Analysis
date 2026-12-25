@@ -1,0 +1,26 @@
+Store ID,Region,State,City,Market,Square Feet,Store Type,Store Size Factor,Annual Operating Expense
+ST-001,Northeast,NY,New York,NYC Metro,110000,Superstore,1.32,4298000.0
+ST-002,Northeast,PA,Philadelphia,Philadelphia Metro,92000,Superstore,1.14,4091000.0
+ST-003,Northeast,MA,Boston,Boston Metro,85000,Standard,1.08,4012000.0
+ST-004,Northeast,NJ,Newark,North Jersey,78000,Standard,1.02,3933000.0
+ST-005,Northeast,CT,Hartford,Central Connecticut,68000,Standard,0.88,3812000.0
+ST-006,Northeast,NY,Buffalo,Western NY,62000,Standard,0.82,3743000.0
+ST-007,South,TX,Dallas,Dallas-Fort Worth,120000,Superstore,1.42,4413000.0
+ST-008,South,TX,Houston,Houston Metro,118000,Superstore,1.39,4388000.0
+ST-009,South,GA,Atlanta,Atlanta Metro,98000,Superstore,1.17,4156000.0
+ST-010,South,FL,Jacksonville,Northeast Florida,88000,Standard,1.05,4038000.0
+ST-011,South,NC,Charlotte,Charlotte Metro,82000,Standard,1.0,3970000.0
+ST-012,South,TN,Nashville,Middle Tennessee,76000,Standard,0.94,3901000.0
+ST-013,South,VA,Richmond,Central Virginia,70000,Standard,0.89,3834000.0
+ST-014,Midwest,IL,Chicago,Chicago Metro,112000,Superstore,1.29,4314000.0
+ST-015,Midwest,OH,Columbus,Central Ohio,90000,Superstore,1.08,4062000.0
+ST-016,Midwest,MI,Detroit,Metro Detroit,87000,Standard,1.0,4020000.0
+ST-017,Midwest,MO,St. Louis,Eastern Missouri,79000,Standard,0.91,3926000.0
+ST-018,Midwest,IN,Indianapolis,Central Indiana,76000,Standard,0.92,3898000.0
+ST-019,Midwest,WI,Milwaukee,Southeast Wisconsin,68000,Standard,0.83,3804000.0
+ST-020,West,CA,Los Angeles,Los Angeles Metro,125000,Superstore,1.45,4468000.0
+ST-021,West,CA,Fresno,Central California,88000,Standard,0.99,4028000.0
+ST-022,West,WA,Seattle,Puget Sound,95000,Superstore,1.18,4127000.0
+ST-023,West,AZ,Phoenix,Phoenix Metro,108000,Superstore,1.27,4270000.0
+ST-024,West,CO,Denver,Front Range,90000,Standard,1.1,4065000.0
+ST-025,West,OR,Portland,Willamette Valley,82000,Standard,0.96,3964000.0

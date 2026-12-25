@@ -1,0 +1,31 @@
+Product ID,Category,Sub-Category,Landed Cost,MSRP
+TEC-001,Technology,Laptop,620.0,899.0
+TEC-002,Technology,Tablet,210.0,329.0
+TEC-003,Technology,Smartphone,420.0,599.0
+TEC-004,Technology,Television,480.0,699.0
+TEC-005,Technology,Printer,110.0,179.0
+TEC-006,Technology,Headphones,55.0,89.0
+TEC-007,Technology,Gaming Console,310.0,499.0
+FUR-001,Furniture,Sofa,390.0,649.0
+FUR-002,Furniture,Dining Table,145.0,229.0
+FUR-003,Furniture,Office Desk,125.0,199.0
+FUR-004,Furniture,Office Chair,48.0,79.0
+FUR-005,Furniture,Bookshelf,85.0,139.0
+FUR-006,Furniture,Recliner,180.0,299.0
+OFF-001,Office Supplies,Pens,3.2,6.99
+OFF-002,Office Supplies,Copy Paper,4.8,8.99
+OFF-003,Office Supplies,Binders,4.5,9.99
+OFF-004,Office Supplies,Paper Clips,1.1,2.99
+OFF-005,Office Supplies,Stapler,6.0,12.99
+OFF-006,Office Supplies,Notebooks,3.5,7.99
+OFF-007,Office Supplies,Ink Cartridges,22.0,39.99
+HOM-001,Home & Kitchen,Coffee Maker,38.0,64.99
+HOM-002,Home & Kitchen,Blender,32.0,54.99
+HOM-003,Home & Kitchen,Cookware Set,75.0,119.0
+HOM-004,Home & Kitchen,Toaster,22.0,39.99
+HOM-005,Home & Kitchen,Vacuum,95.0,159.0
+HOM-006,Home & Kitchen,Microwave,75.0,119.0
+APP-001,Apparel,T-Shirts,7.5,14.99
+APP-002,Apparel,Jeans,24.0,44.99
+APP-003,Apparel,Jackets,38.0,69.99
+APP-004,Apparel,Sneakers,32.0,59.99
