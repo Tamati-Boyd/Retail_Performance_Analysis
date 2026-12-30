@@ -1,11 +1,11 @@
 # American Distribution Services (ADS)
 
-## Sales Profitability Trend
+## Gross Profit by Category
 
 <div align="right">
   
-[links](https://github.com/TamatiBoyd/Retail_Performance_Analysis/blob/main/docs/images/)
+[Next (Top & Bottom 5 Stores by Net Profit)](https://github.com/TamatiBoyd/Retail_Performance_Analysis/blob/main/docs/images/README5.md)
 
 </div>
 
-<img width="100%"  alt="Facility Performance" src="https://github.com/TamatiBoyd/Retail_Performance_Analysis/blob/main/docs/images/Sales_Profitability_Trend.JPG">
+<img width="100%"  alt="Facility Performance" src="https://github.com/TamatiBoyd/Retail_Performance_Analysis/blob/main/docs/images/Gross_Profit_By_Category.JPG">
