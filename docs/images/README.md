@@ -5,7 +5,7 @@
 <div align="right">
 
 ### Facility Performance
-You can still use **bold text** and [links](https://github.com) inside this block.
+[Next (sales profitability trend)](https://github.com/TamatiBoyd/Retail_Performance_Analysis/blob/main/docs/images/README2.md)
 
 </div>
 
