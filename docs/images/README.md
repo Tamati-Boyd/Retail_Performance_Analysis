@@ -9,5 +9,9 @@ You can still use **bold text** and [links](https://github.com) inside this bloc
 
 </div>
 
+| :--- | ---: |
+| ### Dashboard | [links](https://github.com) |
+
+
 <img width="100%"  alt="Facility Performance" src="https://github.com/TamatiBoyd/Retail_Performance_Analysis/blob/main/docs/images/Dashboard.JPG">
 
