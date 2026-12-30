@@ -9,6 +9,8 @@ You can still use **bold text** and [links](https://github.com) inside this bloc
 
 </div>
 
+
+| Left-Aligned | Right-Aligned |
 | :--- | ---: |
 | ### Dashboard | [links](https://github.com) |
 
