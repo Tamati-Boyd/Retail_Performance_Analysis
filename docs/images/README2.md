@@ -4,7 +4,7 @@
 
 <div align="right">
   
-[Next {Regional Net Margin}](https://github.com/TamatiBoyd/Retail_Performance_Analysis/blob/main/docs/images/Regional_Net_Margin.JPG)
+[Next {Regional Net Margin}](https://github.com/TamatiBoyd/Retail_Performance_Analysis/blob/main/docs/images/README3.md)
 
 </div>
 
