@@ -2,7 +2,7 @@
 
 An Excel-based analysis of 4 years of sales (2022-2025) from a fictional department store chain with 25 stores distributed across the United States. It uses Power Query and a Power Pivot data model. DAX measures and PivotTables handle analysis while PivotCharts are used for dashboard visualizations. The goal is to find out what drove profit growth, which regions and stores are efficient, and where to focus next.
 
-![Dashboard](images/dashboard.png)
+![Dashboard](images/dashboard.png) [Dashboard Images](docs/images)
 
 > **Data note:** The dataset is AI-generated and represents a fictional company. The findings describe this data, not a real business.
 
