@@ -2,11 +2,8 @@
 
 ## Project Dashboard Images
 
-<table>
 
-  <tr>
-    <td align="center">Facility Performance             
+
+ align="center" Facility Performance             
       <img width="100%"  alt="Facility Performance" src="https://github.com/TamatiBoyd/Retail_Performance_Analysis/blob/main/docs/images/Dashboard.JPG">
-    </td>
-  </tr>
-</table>
+
