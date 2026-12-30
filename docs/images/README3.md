@@ -4,7 +4,7 @@
 
 <div align="right">
   
-[links](https://github.com/TamatiBoyd/Retail_Performance_Analysis/blob/main/docs/images/README4.MD)
+[Next (Gross Profit by Category)](https://github.com/TamatiBoyd/Retail_Performance_Analysis/blob/main/docs/images/README4.md)
 
 </div>
 
