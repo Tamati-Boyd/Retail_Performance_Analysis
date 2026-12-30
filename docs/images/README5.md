@@ -6,4 +6,4 @@
 | :--- | ---: |
 
 
-<img width="100%"  alt="Facility Performance" src="https://github.com/TamatiBoyd/Retail_Performance_Analysis/blob/main/docs/images/TopBottom_Stores_by_Net_Profit.JPG">
+<img width="100%"  alt="Facility Performance" src="https://github.com/TamatiBoyd/Retail_Performance_Analysis/blob/main/docs/images/TopBottom_Stores_By_Net_Profit.JPG">
