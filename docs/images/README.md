@@ -3,7 +3,7 @@
 ## Dashboard
 <div align="right">
 
-[links](https://github.com/TamatiBoyd/Retail_Performance_Analysis/blob/main/docs/images/README2.md)
+[Next (Sales Profitability Trend)](https://github.com/TamatiBoyd/Retail_Performance_Analysis/blob/main/docs/images/README2.md)
 
 </div>
 
