@@ -1,12 +1,13 @@
 # American Distribution Services (ADS)
 
-## Project Dashboard Images
+## Sales Profitability Trend
 
-<table>
+<div align="right">
+  
+You can still use **bold text** and [links](https://github.com) inside this block.
 
-  <tr>
-    <td align="center">Facility Performance             
-      <img width="100%"  alt="Facility Performance" src="https://github.com/TamatiBoyd/Retail_Performance_Analysis/blob/main/docs/images/Sales_Profitability_Trend.JPG">
-    </td>
-  </tr>
-</table>
+</div>
+
+<img width="100%"  alt="Facility Performance" src="https://github.com/TamatiBoyd/Retail_Performance_Analysis/blob/main/docs/images/Sales_Profitability_Trend.JPG">
+
+
