@@ -7,4 +7,4 @@
 
 <img width="100%"  alt="Regional Net Margin" src="https://github.com/TamatiBoyd/Retail_Performance_Analysis/blob/main/docs/images/Regional_Net_Margin.JPG">
 
-This chart shows consistent growth across all four regions. Midwest improved the most at +6.0 points but because the started behind the others, they remain last. 
+This chart shows consistent growth across all regions with Midwest improving the most at +6.0 points. Due to them starting behind the others however, they remain last. 
