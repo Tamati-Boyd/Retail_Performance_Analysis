@@ -1,4 +1,4 @@
-# American Distribution Services (ADS)
+# Retail Performance Analysis
 
 ## Top & Bottom 5 Stores by Net Profit
 
